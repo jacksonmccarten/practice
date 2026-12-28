@@ -1,2 +1,2 @@
 def divide(a, b):
-    return float(a / b)
+    return float(round(a / b, 2))
